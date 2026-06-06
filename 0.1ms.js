@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Custom Street View Disappearance
+// @name         2 - Custom Street View Disappearance
 // @version      1.4
 // @description  Hide Street View iframe after X seconds in GeoDuels
 // @author       Clanker
@@ -10,7 +10,7 @@
 (function () {
     'use strict';
 
-    let seconds = 0.1;
+    let seconds = 0.4 + 0.1; // ~0.4s delay
     let timeactive = true;
 
     // ==================== MAIN FUNCTION ====================
