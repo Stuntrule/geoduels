@@ -10,7 +10,7 @@
 (function () {
     'use strict';
 
-    let seconds = 0.4 + 0.1; // ~0.4s delay
+    let seconds = 0.4 + 0.1; // ~0.4s delay, ~0.1s removal
     let timeactive = true;
 
     // ==================== MAIN FUNCTION ====================
